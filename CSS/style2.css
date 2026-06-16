@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo img{
+    width: 60px;
+    height: auto;
+}
+
+nav{
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    color: yellow;
+}
+
+#hero{
+    height: 90vh;
+    background-image: url("../Image/background.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.hero-content{
+    background-color: rgba(0,0,0,0.5);
+    padding: 40px;
+}
+
+#hero h1{
+    color: white;
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+#hero p{
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.btn{
+    background-color: yellow;
+    padding: 10px 20px;
+    display: inline-block;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.btn:hover{
+    background-color: black;
+    color: yellow;
+}
+
+
+
+#about{
+    width: 1100px;
+    margin: 50px auto;
+}
+
+#about h2{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-container{
+    display: flex;
+}
+
+.about-image{
+    width: 45%;
+}
+
+.about-image img{
+    width: 100%;
+}
+
+.about-content{
+    width: 55%;
+    padding-left: 40px;
+}
+
+.about-content p{
+    line-height: 1.6;
+}
+
+.info{
+    border: 2px solid yellow;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: blue;
+    color: white;
+}
+
+.info:hover{
+    color: yellow;
+}
+
+#services{
+    width: 1000px;
+    margin: 50px auto;
+}
+
+#services h2{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.services-container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.service{
+    width: 220px;
+    border: 2px solid yellow;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
+
+.service i{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service h3{
+    margin-bottom: 10px;
+}
+
+#contact{
+    width: 1000px;
+    margin: 50px auto;
+}
+
+#contact h2{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-container{
+    display: flex;
+    gap: 30px;
+}
+
+.contact-info{
+    width: 35%;
+    border: 2px solid yellow;
+    padding: 10px;
+}
+
+.contact-info p{
+    margin: 15px 0;
+}
+
+.contact-form{
+    width: 70%;
+    border: 2px solid yellow;
+    padding: 20px;
+    background-color: blue;
+    color: white;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 96%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.contact-form button{
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: yellow;
+    color: black;
+    border: none;
+}
+
+button{
+    display: block;
+    margin: 0 auto;
+}
+
+footer{
+    margin-top: 50px;
+    padding: 20px;
+    border-top: 1px solid #ccc;
+    text-align: center;
+}
+
+footer p{
+    margin-bottom: 15px;
+}
+
+.social-links a{
+    margin: 0 10px;
+    font-size: 24px;
+    text-decoration: none;
+    color: black;
+}
